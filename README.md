@@ -1,8 +1,4 @@
-<!-- ═══════════════════════════════════════════════════════════
-     Save this file as README.md in a PUBLIC repo named exactly
-     "Hammad2k3" (github.com/Hammad2k3/Hammad2k3) and it will
-     appear at the top of your GitHub profile.
-     ═══════════════════════════════════════════════════════════ -->
+
 
 <div align="center">
 
