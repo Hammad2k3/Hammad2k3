@@ -136,16 +136,16 @@ timeline
     2021 : Started B.Sc Data Science at UMT Lahore
     2024 : Machine Learning (Coursera) : Data Scientist in Python (DataCamp)
     2025 Spring : Trainee AI at Datics.AI : DECTHON 2025 Runner-up
-    2025 Summer : Data Science Intern at FiveRivers : AI Engineer at DiverseCity
+    2025 Summer : Data Science Intern at FiveRivers 
     2025 Graduation : B.Sc Data Science completed
-    2026 : Azure AI Fundamentals : IBM AI Developer Professional Certificate
+    2026 : Azure AI Fundamentals : IBM AI Developer Professional Certificate : AI Engineer at DiverseCity
 ```
 
 <details>
 <summary><b>💼 Experience in detail</b></summary>
 <br/>
 
-**AI Engineer · DiverseCity** *(Jun 2025 – Dec 2025)*
+**AI Engineer · DiverseCity** *(November 2026 – Present)*
 - Building an AI-powered CRM that automatically gathers information on potential leads across the internet
 - Chatbot for Q&A plus automated outreach email drafting and sending
 - Worked on multimodal LLM and LLM evaluations
@@ -190,7 +190,7 @@ timeline
 
 ## 🎯 Currently
 
-- 🔭 Building autonomous AI agents with **LangGraph** and **MCP servers**
+- 🔭 Building autonomous AI agents using Production AI with **LangGraph** and **MCP servers**
 - 🌱 Sharpening software engineering skills: clean architecture, APIs, scalability
 - 📦 Pushing more of my projects, notebooks and experiments to GitHub
 - 💬 Ask me about: ML, RAG, LLM evaluation, agentic workflows, data storytelling
