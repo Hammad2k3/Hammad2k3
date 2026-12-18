@@ -134,7 +134,8 @@ timeline
     2025 Spring : Trainee AI at Datics.AI : DECTHON 2025 Runner-up
     2025 Summer : Data Science Intern at FiveRivers 
     2025 Graduation : B.Sc Data Science completed
-    2026 : Azure AI Fundamentals : IBM AI Developer Professional Certificate : AI Engineer at DiverseCity
+    2026 Spring : Azure AI Fundamentals 
+    2026 Fall : IBM AI Developer Professional Certificate : AI Engineer at DiverseCity
 ```
 
 <details>
