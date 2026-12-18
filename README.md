@@ -196,9 +196,6 @@ timeline
 
 ### 🤝 Let's connect
 
-<br>
-✨ Always learning. Always building. Let's connect & collaborate! ✨
-<br/>
 
 *If you're building something intelligent, I'd love to hear about it.*
 
@@ -208,3 +205,8 @@ timeline
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" alt="footer wave" />
 
 </div>
+
+---
+
+✨ *Always learning. Always building. Let's connect & collaborate* ✨
+
