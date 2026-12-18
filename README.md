@@ -196,6 +196,10 @@ timeline
 
 ### 🤝 Let's connect
 
+<br>
+✨ Always learning. Always building. Let's connect & collaborate! ✨
+<br/>
+
 *If you're building something intelligent, I'd love to hear about it.*
 
 [![LinkedIn](https://img.shields.io/badge/Say_hi_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/hammad--shahid)
